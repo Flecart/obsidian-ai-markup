@@ -75,4 +75,5 @@ in step.
 
 ## License
 
-AGPL-3.0-only, like Lightleaf.
+MIT. `src/aiMarkup.ts` comes from Lightleaf (AGPL-3.0-only) and is relicensed here
+under MIT by its author.
